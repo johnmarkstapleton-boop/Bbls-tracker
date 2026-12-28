@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111111">
+  <title>BBLS Tracker</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><h1>BBLS Tracker</h1></header>
+  <main id="view"></main>
+  <div id="restbar">
+    <span class="t" id="restt">0:00</span>
+    <button id="restskip" class="ghost">Dismiss</button>
+  </div>
+  <nav>
+    <button data-tab="today" class="on">Today</button>
+    <button data-tab="history">History</button>
+    <button data-tab="lifts">1RM</button>
+    <button data-tab="settings">Settings</button>
+  </nav>
+  <script src="core.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
